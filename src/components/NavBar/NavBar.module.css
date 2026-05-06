@@ -1,0 +1,75 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background-color: var(--bg-dark); 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brandContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logoCircle {
+  width: 65px;
+  height: 65px;
+  border-radius: 100%;
+  overflow: hidden;
+  border: 2px solid rgb(66, 66, 66);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.logoCircle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nameBadge {
+  padding: 6px 15px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background-image: linear-gradient(rgba(80, 80, 80, 0.973), rgba(56, 56, 56, 0.6)), 
+                    url('https://www.magnific.com/es/foto-gratis/vaciar-plataforma-madera-mesa-espacio-borrosa-centro-comercial-o-centro-comercial-fondo-montaje-pantalla-producto-escritorio-madera-copia-espacio_1235755.htm#fromView=search&page=1&position=49&uuid=f9146c4c-e933-4a21-a9d9-c9d0251a819e&query=+carrito+restaurante+background');
+  border: 1 solid #353028;
+}
+
+.businessName {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.4rem;
+  color: rgb(248, 193, 130);
+  margin: 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgb(29, 28, 27);
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+}
+
+.navList a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.navList a:hover {
+  color: var(--accent);
+}

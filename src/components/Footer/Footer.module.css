@@ -1,0 +1,45 @@
+.footer {
+  background-color: #0a0a0a;
+  color: var(--text-muted);
+  padding: 3rem 2rem 1rem;
+  margin-top: 50px;
+  border-top: 1px solid #333;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.section h3 {
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.socials a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.bottomBar {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  font-size: 0.8rem;
+}
