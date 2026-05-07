@@ -1,0 +1,104 @@
+.cardContainer {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  height: 400px;
+  /* El clip-path corta la esquina superior derecha creando una diagonal */
+  clip-path: polygon(0 0, 85% 0, 100% 15%, 100% 100%, 0 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-end;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* El degradado se superpone a la imagen que pases por estilos en línea */
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+  transition: transform 0.4s ease-out;
+}
+
+/* Efecto de ligero acercamiento al fondo cuando el cursor entra */
+.cardContainer:hover .background {
+  transform: scale(1.05);
+}
+
+.contentOverlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 20px;
+  /* Empujamos este panel fuera del contenedor padre */
+  transform: translateY(60%);
+  background: rgba(30, 30, 30, 0.9);
+  backdrop-filter: blur(5px);
+  border-top: 2px solid #ff9800;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.cardContainer:hover .contentOverlay {
+  /* Al hacer hover, el panel vuelve a su posición original */
+  transform: translateY(0);
+}
+
+.title {
+  color: #ff9800;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.description {
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0;
+  transition: opacity 0.4s ease-out 0.1s;
+}
+
+.cardContainer:hover .description {
+  opacity: 1;
+}
+
+.price {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.addButton {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: var(--accent);
+  color: #121212;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.addButton:hover {
+  background-color: #e68a00;
+}
+
+.contentOverlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 20px;
+  transform: translateY(75%); 
+  background: rgba(30, 30, 30, 0.95);
+  backdrop-filter: blur(8px);
+  border-top: 2px solid var(--accent);
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
