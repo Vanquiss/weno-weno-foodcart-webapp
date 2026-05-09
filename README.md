@@ -1,3 +1,27 @@
+
+
+# Weno Weno - Foodcart Web App
+
+Este repositorio contiene la interfaz web desarrollada para el carrito de comida rápida Weno Weno. El sistema fue construido como una landing page enfocada en la presentacion de productos, localizacion y valores
+
+### Entorno Tecnológico
+* **Librería de Interfaz:** React estructurado mediante Vite.
+* **Diseño Visual:** CSS gestionado por componentes.
+* **Alojamiento:** Despliegue automatizado y entrega continua a través de Vercel.
+
+### Instrucciones de Ejecucion Local
+Para levantar este proyecto en un entorno de desarrollo, es necesario contar con Node.js instalado en el sistema. Los pasos son los siguientes:
+
+1. Clonar el repositorio en la máquina local.
+2. Ejecutar `npm install` en la raíz del proyecto para descargar las dependencias.
+3. Ejecutar `npm run dev` para inicializar el servidor local proporcionado por Vite.
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
